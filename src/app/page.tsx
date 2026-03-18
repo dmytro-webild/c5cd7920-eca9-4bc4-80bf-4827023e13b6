@@ -50,7 +50,7 @@ export default function LandingPage() {
           background={{ variant: "rotated-rays-animated" }}
           leftCarouselItems={[
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6Lf5g40xylW11G6GlFqzX17oY/futuristic-cyberpunk-holographic-interfa-1773804756620-9ecc8013.png",              imageAlt: "Cyberpunk holographic interface"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6Lf5g40xylW11G6GlFqzX17oY/futuristic-cyberpunk-holographic-interfa-1773804756620-9ecc8013.png?_wi=1",              imageAlt: "Cyberpunk holographic interface"
             },
             {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6Lf5g40xylW11G6GlFqzX17oY/cyberpunk-drone-or-tech-device-with-glow-1773804755912-39e64e6d.png",              imageAlt: "Futuristic tech device"
@@ -61,7 +61,7 @@ export default function LandingPage() {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6Lf5g40xylW11G6GlFqzX17oY/cyberpunk-city-skyline-with-neon-red-lig-1773804755156-e7cba3a3.png",              imageAlt: "Cyberpunk neon cityscape"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6Lf5g40xylW11G6GlFqzX17oY/futuristic-cyberpunk-holographic-interfa-1773804756620-9ecc8013.png",              imageAlt: "Digital matrix interface"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6Lf5g40xylW11G6GlFqzX17oY/futuristic-cyberpunk-holographic-interfa-1773804756620-9ecc8013.png?_wi=2",              imageAlt: "Digital matrix interface"
             }
           ]}
           buttons={[
